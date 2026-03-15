@@ -39,7 +39,7 @@ for image storage)
 
 1.  Clone the repository
 
-git clone https://github.com/your-username/Skill-Sync.git
+git clone https://github.com/Harry-Patel-1172/Skill-Sync.git
 
 2.  Move into the project folder
 
