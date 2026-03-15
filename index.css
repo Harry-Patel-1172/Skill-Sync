@@ -1,0 +1,7 @@
+body {
+    height: 100vh;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+    display: none;
+}

@@ -1,0 +1,126 @@
+.topbar-main {
+    width: 100%;
+    height: 70px;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff); /* Matches your app's gradient */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+    padding: 0 20px; /* Added padding for better spacing */
+}
+  
+.logo {
+    width: 55px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.1); /* Slight zoom on hover */
+}
+
+.react-icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 50%; /* Reduced width for better spacing */
+    margin-left: -3%; /* Fine-tuned for centering */
+}
+
+.react-icon {
+    color: #5e5e5e;
+    cursor: pointer;
+    font-size: 1.4em; /* Slightly increased size for better visibility */
+    transition: color 0.3s, transform 0.3s;
+}
+
+.react-icon:hover {
+    color: #0072b1; /* Matches the primary color */
+    transform: scale(1.2); /* Smoother scaling */
+}
+
+.user-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+    // position: absolute;
+    // right: 20px;
+    transition: box-shadow 0.3s ease;
+}
+
+.user-logo:hover {
+    box-shadow: 0 4px 12px rgba(0, 114, 177, 0.3); /* Hover effect for user image */
+}
+
+.popup-position {
+    position: absolute;
+    right: 10px;
+    top: 65px;
+    z-index: 99;
+}
+
+.search-results {
+    position: absolute;
+    left: 50%;
+    max-height: 300px;
+    transform: translateX(-50%);
+    overflow: scroll;
+    &::-webkit-scrollbar {
+        display: none;
+      }
+    top: 60px;
+    width: 40%;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid #ADBBDC; /* Subtle border to match color palette */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Shadow for search results */
+  
+    .search-inner {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        padding: 10px;
+        cursor: pointer;
+        border-radius: 10px;
+        transition: background-color 0.3s ease;
+      
+        img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+      
+        .name {
+            font-family: 'Roboto', sans-serif; /* Modern font */
+            font-size: 15px;
+            color: #333; /* Darker color for readability */
+        }
+    }
+  
+    .search-inner:hover {
+        background-color: rgba(0, 114, 177, 0.1); /* Subtle hover color */
+    }
+}
+
+/* For smaller screens */
+@media screen and (max-width: 700px) {
+    .react-icons {
+        padding: 10px;
+        width: 100%; /* Icons take up full width on smaller screens */
+        justify-content: space-around; /* Better alignment */
+    }
+
+    .user-logo {
+        right: 20px;
+    }
+
+    .logo {
+        margin-left: 20px;
+    }
+}

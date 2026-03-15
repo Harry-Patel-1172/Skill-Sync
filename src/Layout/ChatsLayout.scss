@@ -1,0 +1,47 @@
+.chats-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-container {
+    display: flex;
+    overflow: hidden;
+    height: calc(100vh - 70px);
+    background-color: yellowgreen;
+
+    .left {
+        width: 25%;
+        height: 100%;
+        background-color: white;
+    }
+
+    .right {
+        width: 75%;
+        height: 100%;
+        background-color: white;
+    }
+}
+
+.chat-list {
+    .list-title {
+        font-size: x-large;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0px 20px;
+        font-weight: 500;
+    }
+
+    .user-list {
+        height: 100%;
+        background: white;
+        overflow-y: auto;
+        max-height: calc(100vh - 130px);
+        overflow-y: scroll;
+        overflow-x: hidden;
+        scrollbar-width: none;
+        padding: 0px 10px;
+    }
+}

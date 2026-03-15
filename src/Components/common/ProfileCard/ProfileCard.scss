@@ -1,0 +1,170 @@
+$primary-color: #0072b1;  // Original primary color
+$secondary-color: #0073b1; // Original secondary color
+$focus-color: #006299;     // Original focus color
+
+$primary-gradient: linear-gradient(135deg, #89f7fe, #66a6ff); 
+$secondary-gradient: linear-gradient(135deg, #ff9a9e, #fecfef); 
+
+.profile-card {
+    width: auto;
+    height: auto;
+    background-color: #1e1e2f; // Dark background for profile card
+    margin: 30px;
+    border-radius: 5px;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); // Add shadow for depth
+
+    .edit-btn {
+        position: absolute;
+        right: 20px;
+        padding: 5px;
+
+        .edit-icon {
+            color: white;
+            cursor: pointer;
+        }
+    }
+    
+    .edit-btn:hover {
+        background-color: #333; // Darker hover background
+        border-radius: 50%;
+        .edit-icon {
+            background-color: #333;
+        }
+    }
+    
+    .profile-info {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        margin-bottom: 10px;
+        
+        .photo-count{
+            font-size: larger;
+            font-weight: 500;
+            color: #d0d0d0;
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            justify-content: center;
+            .followers p,.followings p{
+                margin: 0;
+            }
+            .count{
+                display: flex;
+                justify-content: center;
+            }
+        }
+        .profile-image {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+            border-radius: 50%;
+            border: 2px solid #505050; // Lighter border for contrast
+            padding: 0.5%;
+            cursor: pointer;
+        }
+        
+        .right-info {
+            margin-top: 30px;
+            margin-right: 30px;
+
+            .college, .company {
+                font-family: system-ui;
+                font-size: 14px;
+                color: #d0d0d0; // Lighter text color for readability
+                font-weight: 600;
+                line-height: 24px;
+            }
+
+            .company {
+                margin-top: -10px;
+            }
+        }
+    }
+    
+    .userName {
+        font-family: system-ui;
+        color: #d0d0d0;
+        font-weight: 600;
+        font-size: 24px;
+        .follow-btn{
+            margin-left: 20px;
+            font-size: 16px;
+            font-style: normal;
+            color:#00bfff;
+            cursor:pointer;
+        }
+    }
+
+    .userEmail {
+        margin-top: -10px;
+        font-family: system-ui;
+        color: #d0d0d0; // Lighter text color for readability
+        font-size: 16px;
+    }
+
+    .heading {
+        margin-top: -10px;
+        font-family: system-ui;
+        color: #d0d0d0; // Lighter text color for readability
+        font-size: 16px;
+        width: 320px;
+        line-height: 20px;
+    }
+
+    .location {
+        font-family: system-ui;
+        color: #d0d0d0; // Lighter text color for readability
+        font-size: 16px;
+    }
+
+    .website {
+        color: #00bfff; // Lighter color for website link
+        text-decoration: underline;
+    }
+
+    .website:link {
+        color: #00bfff; // Lighter color for website link
+    }
+
+    .skill-label {
+        color: #d0d0d0;
+        font-weight: 600;
+    }
+    .skills , .about-me{
+        color: #d0d0d0;
+    }
+}
+
+.posts-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-bottom: 15px;
+
+    .profile-status-main {
+        width: 80%;
+        background-color: #2a2a3d; // Darker background for posts
+        border-radius: 5px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        text-align: center;
+    }
+    .no-posts{
+        font-family: system-ui;
+        color: #d0d0d0; // Lighter text color for readability
+        font-size: 16px;
+        margin: 0;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .profile-card {
+        .profile-info {
+            display: contents;
+        }
+    }
+}

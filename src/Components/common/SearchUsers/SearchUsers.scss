@@ -1,0 +1,32 @@
+.search-users{
+    width:40%;
+    display:flex;
+    align-items: center;
+
+    .close-icon{
+        margin-left:-30px;
+        color:#707070;
+    }
+
+    input{
+        height:40px;
+        width:100%;
+        background-color: rgba(255, 255, 255, 0.402);
+        border: 1px solid whitesmoke;
+        border-radius: 10px;
+        color:#212121;
+        padding-left: 10px;
+        outline:none;
+        font-family: system-ui;
+        font-size: 14px;
+    }
+
+    input:focus{
+        border: 2px solid #006299;
+    }
+
+    ::placeholder{
+        font-family: Inter;
+        font-size: 14px;
+    }
+}

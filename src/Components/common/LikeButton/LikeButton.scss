@@ -1,0 +1,132 @@
+.like-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+  padding: 7px 10px;
+  margin-bottom: -20px;
+
+  .like-comment {
+      display: grid;
+      grid-template-columns: auto auto auto auto;
+      margin-top: 5px;
+  }
+
+  .comment-input {
+      height: 40px;
+      background-color: #3A3A3A; /* Darker background for input */
+      padding-left: 10px;
+      border-radius: 30px;
+      border: 1px solid #505050; /* Adjusted border color */
+      font-family: system-ui;
+      color: #D0D0D0; /* Light text color */
+      font-size: 16px;
+  }
+
+  .comment-input:focus {
+      outline: 1px solid #0072b1; /* Highlight border on focus */
+      color: #D0D0D0; /* Light text color */
+  }
+
+  .add-comment-btn {
+      width: 150px;
+      height: 35px;
+      background-color: #0072b1; /* Primary color for button */
+      color: white;
+      outline: none;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      margin-top: 15px;
+      margin-bottom: 15px;
+      transition: background-color 0.3s ease;
+
+      &:hover {
+          background-color: #005b8b; /* Darker shade on hover */
+      }
+  }
+
+  .comments-container {
+      padding: 10px 0px;  
+      max-height: 200px;
+      overflow-y: scroll;
+
+      .all-comments {
+          display: flex;
+          justify-content: center;
+          flex-direction: column;
+          background-color: #2A2A3D; /* Darker background for comments */
+          border-radius: 10px;
+          position: relative;
+          margin: 10px;
+          padding: 5px;
+
+          .comment-img-name {
+              display: flex;
+              align-items: center;
+
+              .comment-image {
+                  width: 30px;
+                  height: 30px;
+                  border-radius: 50%;
+                  object-fit: cover;
+              }
+
+              .name {
+                  color: #E0E0E0; /* Light color for commenter's name */
+                  text-decoration: none;
+              }
+          }
+
+          .comment {
+              margin-left: 10px;
+              margin-top: 0px;
+              color: #D0D0D0; /* Light color for comment text */
+          }
+
+          .timestamp {
+              position: absolute;
+              right: 10px;
+              top: 10px;
+              color: #A0A0A0; /* Softer color for timestamp */
+          }
+      }
+  }
+
+  .hr-line {
+      hr {
+          border-top: 1px solid #d4d4d4; /* Darker line */
+      }
+  }
+
+  p {
+      font-family: Inter, sans-serif;
+      font-weight: 400;
+      color: rgba(210, 210, 210, 0.835); /* Light text color */
+      font-size: 14px;
+      margin-left: 5px;
+  }
+
+  .likes-comment-inner {
+      display: flex;
+      align-items: center;
+      margin-top: -20px;
+
+      p {
+          font-family: Inter, sans-serif;
+          font-weight: 600;
+          color: rgba(210, 210, 210, 0.835); /* Light text color */
+          font-size: 16px;
+      }
+
+      span {
+          display: flex;
+          cursor: pointer;
+          color: #D0D0D0; /* Light color for span */
+      }
+  }
+}
+
+.comments-outer {
+  padding-bottom: 20px;
+}

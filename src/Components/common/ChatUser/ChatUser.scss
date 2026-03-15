@@ -1,0 +1,47 @@
+.chat-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    cursor: pointer;
+    background: white;
+    margin-top: 5px;
+    overflow: hidden;
+    /* Prevents content from overflowing */
+
+    .user-img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .user-data {
+        flex-grow: 1;
+        min-width: 0;
+
+        .user-name {
+            font-weight: 500;
+        }
+    }
+
+    .message-data {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+
+        .message {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 70%;
+        }
+
+        .time-stamp {
+            font-size: 12px;
+            color: gray;
+            white-space: nowrap;
+        }
+    }
+}
